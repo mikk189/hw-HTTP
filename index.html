@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Country Search</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container">
+<h1>Country search</h1>
+<label class="search-label" for="search-input">Enter country name</label>
+<input id="search-input" class="search-input" type="text" autocomplete="off" placeholder="Type a country name..." />
+
+
+<div id="results" class="results"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/lodash.debounce@4.0.8/index.js"></script>
+<script type="module" src="js/fetchCountries.js"></script>
+<script type="module" src="js/index.js"></script>
+</main>
+</body>
+</html>
